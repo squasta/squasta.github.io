@@ -1,5 +1,5 @@
 # squasta.github.io
-[Stanislas Quastana](https://stanislas.io)'s mindmaps repo  (still work in progress...Last update : September 14th 2026)
+[Stanislas Quastana](https://stanislas.io)'s mindmaps repo  (still work in progress...Last update : December 16th 2026)
 
 You will find here a lot of mindmaps, workflows full of links to documentations on Nutanix, Microsoft Azure, AWS, Kubernetes, FinOps, Google Cloud, GenAI certifications...
 
