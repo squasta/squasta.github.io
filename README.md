@@ -252,6 +252,14 @@ You will find here a lot of mindmaps, workflows full of links to documentations 
 
 - [Amazon GenAI Practitioner / AI Challenges](aichallenges.html) [ -- PDF version](aichallenges.pdf)
 
+- [AWS AI Business Strategist - Domain 1](aws-aibusinessstrategist-domain1.html) [ -- PDF version](aws-aibusinessstrategist-domain1.pdf)
+
+- [AWS AI Business Strategist - Domain 2](aws-aibusinessstrategist-domain2.html) [ -- PDF version](aws-aibusinessstrategist-domain2.pdf)
+
+- [AWS AI Business Strategist - Domain 3](aws-aibusinessstrategist-domain3.html) [ -- PDF version](aws-aibusinessstrategist-domain3.pdf)
+
+- [AWS AI Business Strategist - Domain 4](aws-aibusinessstrategist-domain4.html) [ -- PDF version](aws-aibusinessstrategist-domain4.pdf)
+
 
 ## AWS Security Specialist
 
